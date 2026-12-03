@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mail-guard"
+version = "1.0.0"
+description = "audit a domain's email security (spf, dmarc, dkim, mta-sts, bimi) and trace suspicious email headers"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "byx" }]
+requires-python = ">=3.9"
+keywords = ["email", "spf", "dmarc", "dkim", "mta-sts", "phishing", "osint", "security"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Security",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+mail-guard = "mail_guard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/byx051/mail-guard"
+Source = "https://github.com/byx051/mail-guard"
+Issues = "https://github.com/byx051/mail-guard/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
