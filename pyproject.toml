@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mail-guard"
+name = "mail-guard-cli"
 version = "1.0.0"
 description = "audit a domain's email security (spf, dmarc, dkim, mta-sts, bimi) and trace suspicious email headers"
 readme = "README.md"

@@ -1,8 +1,8 @@
 # mail-guard
 
 <p>
-  <a href="https://pypi.org/project/mail-guard/"><img src="https://img.shields.io/pypi/v/mail-guard?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
-  <a href="https://pypi.org/project/mail-guard/"><img src="https://img.shields.io/pypi/pyversions/mail-guard?style=flat-square&labelColor=000&color=222" alt="python"></a>
+  <a href="https://pypi.org/project/mail-guard-cli/"><img src="https://img.shields.io/pypi/v/mail-guard-cli?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/mail-guard-cli/"><img src="https://img.shields.io/pypi/pyversions/mail-guard-cli?style=flat-square&labelColor=000&color=222" alt="python"></a>
   <a href="https://github.com/byx051/mail-guard/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/byx051/mail-guard/ci.yml?style=flat-square&labelColor=000&label=tests" alt="tests"></a>
   <img src="https://img.shields.io/badge/dependencies-0-222?style=flat-square&labelColor=000" alt="zero dependencies">
   <img src="https://img.shields.io/github/license/byx051/mail-guard?style=flat-square&labelColor=000&color=222" alt="license">
@@ -11,7 +11,7 @@
 check how easy it is to fake email from a domain, and trace where a suspicious email really came from.
 
 ```bash
-pip install mail-guard
+pip install mail-guard-cli
 ```
 
 ## audit a domain
